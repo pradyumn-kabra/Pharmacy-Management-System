@@ -33,7 +33,7 @@ Stores medicine details including:
 * Price
 * Quantity
 
-### bill
+### Bill
 
 Stores customer order information including:
 
